@@ -1,0 +1,3 @@
+.booking-summary > p:not(.eyebrow) { color: var(--muted); }
+.checkout-layout .form-card { box-shadow: none; }
+.checkout-layout .form-card .muted { line-height: 1.5; }
